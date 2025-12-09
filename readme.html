@@ -1,0 +1,25 @@
+Esse projetinho é um mini catálogo de produtos feito em JavaScript puro. Ele permite filtrar produtos por categoria e disponibilidade em estoque.
+Ele também calcula o valor total dos produtos em estoque. 
+
+### Como usar
+1. Clone o repositório ou baixe os arquivos
+2. Abra o arquivo `index.html` em um navegador
+3. Use o botão "Todos" para ver todos os produtos
+4. Use o botão "Em estoque" para ver apenas os produtos disponíveis
+5. Use o botão "Total em estoque" para ver o valor total dos produtos disponíveis
+
+### Estrutura dos arquivos
+- `index.html`: estrutura básica.
+- `style.css`: cores em rosinha e estilos para a página.
+- `script.js`: lógica por trás do catálogo de produtos.
+
+
+Para montar o catálogo fiz uma estrutura básica no HTML. Coloquei o nome da página, os botões para filtrar os produtos e uma área para mostrar os resultados, bem simples.
+No CSS, usei cores em tons de rosa para deixar a página mais colorida e estilos simples para os botões ficarem proporcionais em tamanho e centralizados.
+No JavaScript, comecei criando uma classe chamada `Produto` para representar cada produto com suas propriedades: nome, preço, categoria e se está em estoque ou não. 
+Depois, criei um array com os produtos usando essa classe, onde defini os nomes, preços e as categorias de cada um deles.
+Peguei a div de resultado do HTML para mostrar os produtos filtrados.
+Criei uma função chamada `mostrar` que recebe uma lista de produtos e exibe cada um deles na tela.
+Também adicionei os botões para filtrar os produtos;
+O botão "Todos" mostra todos os produtos, o botão "Em estoque" filtra apenas os que estão disponíveis, e o botão "Total em estoque" calcula e exibe o valor total dos produtos em estoque.
+
